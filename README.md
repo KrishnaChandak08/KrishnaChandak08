@@ -1,4 +1,4 @@
-# Hi there, I'm Krishna 👋
+# Hi there, I'm Krishna 
 
 I'm currently pursuing my BTech in CSE (AI/ML) at SRM KTR. I am all about exploring new tech and diving deep into the AI space.
 
