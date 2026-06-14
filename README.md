@@ -19,7 +19,7 @@ Full transparency: I'm still learning programming languages, and honestly, I don
   * Deployed and managed content for major community events, such as "MS Fabric Data Days" and "Global Fabric Days 2026".
 
 ### ⚡ Outside of Tech
-When I'm away from the keyboard, you'll usually find me on the football pitch, following RCB in the IPL, or unwinding with Genshin Impact and EA SPORTS FC. 
+When I'm away from the keyboard, I'm huge on sports. Tennis is my absolute favorite, but I also play an above-average game of cricket, football, table tennis, and badminton. To unwind, I enjoy kicking back with some video games.
 ---
 📫 **How to reach me:** 
 Email: chandakkrishna.2003008@gmail.com
