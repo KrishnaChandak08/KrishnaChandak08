@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Krishna 👋
 
-<!--
-**KrishnaChandak08/KrishnaChandak08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently pursuing my BTech in CSE (AI/ML) at SRM KTR. I am all about exploring new tech and diving deep into the AI space.
 
-Here are some ideas to get you started:
+Full transparency: I'm still learning programming languages, and honestly, I don't really vibe with writing raw code from scratch. Instead, I'm a power user of AI. I use tools like Claude Code to build my projects, figure things out, and bring my ideas to life. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I'm About
+* **Education:** BTech CSE (AI/ML) @ SRM KTR
+* **My Workflow:** Claude Code, AI-assisted development
+* **Interests:** Exploring new technologies, Artificial Intelligence, Machine Learning
+
+### 🚀 Featured Work
+
+**[biworld.in](https://biworld.in)**
+* **How I built it:** Leveraged Claude Code as my primary development engine to architect and ship frontend features using HTML, CSS, and lightweight JavaScript.
+* **Key Contributions:**
+  * Engineered the new events page entirely from scratch, scaling the codebase to over 1,000 lines.
+  * Designed and implemented responsive UI components, including custom collapsible sections for past events and dynamic ticket cards.
+  * Deployed and managed content for major community events, such as "MS Fabric Data Days" and "Global Fabric Days 2026".
+
+### ⚡ Outside of Tech
+When I'm away from the keyboard, you'll usually find me on the football pitch, following RCB in the IPL, or unwinding with Genshin Impact and EA SPORTS FC. 
+---
+📫 **How to reach me:** 
+Email: chandakkrishna.2003008@gmail.com
+Linkedin: https://www.linkedin.com/in/krishna-chandak-2b402639a/
